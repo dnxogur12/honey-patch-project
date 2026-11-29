@@ -1,5 +1,7 @@
 #include "detect/detector.h"
 
+#include <climits>
+#include <cstdlib>
 #include <vector>
 
 namespace hp::detect {
@@ -71,6 +73,16 @@ DetectResult inspect_file_name(const std::string& name) {
 
     std::string twice = decode_once(name);  // 4) 이중 인코딩
     if (twice != name && check(twice).is_attack) return {true, "double-encoded path traversal"};
+    return {false, ""};
+}
+
+// 5) 심볼릭 링크: 문자열 정규화(1~4)는 링크가 가리키는 곳을 모르므로 실제 경로로 한 번 더 확인
+DetectResult inspect_resolved_path(const std::string& base_dir, const std::string& name) {
+    char buf[PATH_MAX];
+    if (!realpath(base_dir.c_str(), buf)) return {false, ""};  // 기준 디렉터리 없음 → 판정 불가
+    std::string base = std::string(buf) + "/";
+    if (!realpath((base_dir + "/" + name).c_str(), buf)) return {false, ""};  // 대상 없음 → 404
+    if (std::string(buf).compare(0, base.size(), base) != 0) return {true, "symlink escapes base dir"};
     return {false, ""};
 }
 

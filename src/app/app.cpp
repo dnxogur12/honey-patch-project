@@ -69,6 +69,7 @@ HttpResponse App::handle_files(const HttpRequest& req, ConnContext& ctx) {
     // 원래 취약 코드에 추가된 입력 검사. Unpatched 모드는 이 블록이 없는 원래 코드와 같다.
     if (mode_ != Mode::Unpatched) {
         DetectResult d = detect::inspect_file_name(name);
+        if (!d.is_attack) d = detect::inspect_resolved_path(root_ + "/files", name);  // 심볼릭 링크 탈출
         if (d.is_attack) {
             logger::write("DETECT", "conn=" + std::to_string(ctx.conn_id) + " attack name=\"" + name +
                                         "\" reason=" + d.reason);
