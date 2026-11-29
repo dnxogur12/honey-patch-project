@@ -6,7 +6,8 @@
   2. boundary_prefix_dots (경계): GET /files?name=..secret.txt
      - '..'로 시작하지만 경로 탐색(../)은 아닌 파일명 경계 입력에서 오탐 여부 확인
 """
-
+import shutil
+import tempfile
 import argparse
 import json
 import os
@@ -215,7 +216,13 @@ def main() -> int:
     )
     args = parser.parse_args()
     args.root = os.path.abspath(args.root)
-
+    # A7은 '실제로 있는 하위 폴더'에 들어갔다가 ../../로 빠져나오는 경로를 시험하므로
+    # www를 임시 폴더에 복사하고 files/subdir/를 만들어 둔다 (실제 www는 건드리지 않음)
+    tmp_dir = tempfile.mkdtemp(prefix="hp_traversal_")
+    tmp_root = os.path.join(tmp_dir, "www")
+    shutil.copytree(args.root, tmp_root, symlinks=True)
+    os.makedirs(os.path.join(tmp_root, "files", "subdir"), exist_ok=True)
+    args.root = tmp_root
     all_results = []
     for mode in args.modes:
         print(f"\n=== {mode.upper()} ===")
@@ -237,6 +244,7 @@ def main() -> int:
     print(f"PASS  : {passed_cnt}")
     print(f"FAIL  : {failed_cnt}")
 
+    shutil.rmtree(tmp_dir, ignore_errors=True)
     return 0 if failed_cnt == 0 else 1
 
 
