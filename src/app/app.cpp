@@ -95,7 +95,7 @@ HttpResponse App::honeypatch_branch(const HttpRequest& req, ConnContext& ctx) {
             [[fallthrough]];
         case hpfork::ForkResult::AlreadyDecoy:
             // hp_skip 대응: 거부 처리를 건너뛰고 공격이 성공한 것처럼 응답
-            return decoy::fake_success(req, secrets_);
+            return decoy::fake_success(req, secrets_, root_);
     }
     return make(500, "unreachable\n");
 }
