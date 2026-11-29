@@ -46,6 +46,9 @@ def run_case(name, honey_text, expected):
         (root / "www" / "decoy").mkdir(parents=True)
         shutil.copy2(ROOT / "www" / "secret.txt", root / "www" / "secret.txt")
         (root / "www" / "public").mkdir(parents=True, exist_ok=True)
+        # Decoy(C3)는 www/files/ 기준 실제 경로로 대상을 찾으므로 files/ 가 있어야
+        # ../secret.txt 가 www/secret.txt 로 해석된다 (없으면 미패치처럼 404).
+        (root / "www" / "files").mkdir(parents=True, exist_ok=True)
         (root / "www" / "decoy" / "honey_data.txt").write_text(
             honey_text, encoding="utf-8"
         )
