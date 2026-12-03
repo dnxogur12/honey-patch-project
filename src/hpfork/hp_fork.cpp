@@ -10,7 +10,6 @@
 #include <cerrno>
 #include <cstdint>
 #include <cstdio>
-#include <cstdlib>
 #include <cstring>
 
 #include "common/logger.h"
@@ -22,9 +21,7 @@ constexpr unsigned kDecoyMaxLifetimeSec = 120;  // Decoy 자식 최대 수명 (S
 // 동시에 살아 있을 수 있는 Decoy 최대 수 (= 세션 표 크기).
 // 공격이 몰려 fork가 무한히 일어나면 프로세스 수가 폭증해 서버 전체가 죽을 수 있으므로 상한을 둔다.
 // 표가 꽉 차면 fork하지 않고 Failed를 반환 → app이 일반 패치(403)로 대체 응답한다.
-constexpr int kDefaultMaxConcurrentDecoys = 16;
-constexpr int kMaxSlotCapacity = 1024;
-int g_max_concurrent_decoys = kDefaultMaxConcurrentDecoys;
+constexpr int kMaxConcurrentDecoys = 16;
 
 // ---------------------------------------------------------------------------
 // 살아 있는 Decoy 세션 표 (부모 프로세스 전용)
@@ -38,10 +35,10 @@ struct DecoySlot {
     std::uint64_t conn_id = 0;
     timespec start{};  // fork 직전 시각 (CLOCK_MONOTONIC)
 };
-DecoySlot g_slots[kMaxSlotCapacity];
+DecoySlot g_slots[kMaxConcurrentDecoys];
 
 // SIGCHLD 핸들러 등록에 성공했는지. 실패해 SIG_IGN으로 대체된 경우에는 칸이 비워지지 않으므로
-// 개수 제한을 적용하지 않는다 (적용하면 상한 횟수 공격 후 영원히 403만 나감).
+// 개수 제한을 적용하지 않는다 (적용하면 16번 공격 후 영원히 403만 나감).
 bool g_reaper_installed = false;
 
 // 핸들러에서 로그 메시지를 만들기 위한 고정 버퍼 (std::string 대신)
@@ -136,11 +133,8 @@ void on_sigchld(int) {
 
 // 빈 칸 찾기. SIGCHLD가 막힌 상태에서만 호출할 것. 표가 꽉 찼으면 nullptr.
 DecoySlot* find_free_slot() {
-    const int limit = (g_max_concurrent_decoys < kMaxSlotCapacity)
-                          ? g_max_concurrent_decoys
-                          : kMaxSlotCapacity;
-    for (int i = 0; i < limit; ++i) {
-        if (g_slots[i].pid == 0) return &g_slots[i];
+    for (auto& s : g_slots) {
+        if (s.pid == 0) return &s;
     }
     return nullptr;
 }
@@ -198,16 +192,6 @@ void isolate_decoy(const std::string& conn) {
 }  // namespace
 
 void init() {
-    if (const char* env_limit = std::getenv("HP_MAX_DECOYS")) {
-        char* end = nullptr;
-        errno = 0;
-        const long parsed = std::strtol(env_limit, &end, 10);
-        if (errno == 0 && end != env_limit && *end == '\0' &&
-            parsed >= 1 && parsed <= kMaxSlotCapacity) {
-            g_max_concurrent_decoys = static_cast<int>(parsed);
-        }
-    }
-
     struct sigaction sa {};
     sa.sa_handler = on_sigchld;
     sigemptyset(&sa.sa_mask);
@@ -222,8 +206,6 @@ void init() {
                                   ", fallback to SIG_IGN");
         ::signal(SIGCHLD, SIG_IGN);
     }
-
-    logger::write("FORK", "max concurrent decoys set to " + std::to_string(g_max_concurrent_decoys));
 }
 
 ForkResult fork_decoy(ConnContext& ctx) {
@@ -247,7 +229,7 @@ ForkResult fork_decoy(ConnContext& ctx) {
     DecoySlot* slot = find_free_slot();
     if (!slot && g_reaper_installed) {
         ::sigprocmask(SIG_SETMASK, &old_mask, nullptr);
-        logger::write("FORK", conn + " decoy limit reached (" + std::to_string(g_max_concurrent_decoys) +
+        logger::write("FORK", conn + " decoy limit reached (" + std::to_string(kMaxConcurrentDecoys) +
                                   " alive), no fork");
         return ForkResult::Failed;
     }
