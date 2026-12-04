@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-04T17:25:20Z",
+  "command": "python3 scripts/exp_decoy_cap.py --pilot --out results/week14/pilot-final",
+  "os": "Ubuntu 22.04.5 LTS",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "machine": "x86_64",
+  "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "python": "3.10.12",
+  "cmake": "cmake version 3.22.1",
+  "build": "cmake -S . -B build/week14 -DCMAKE_BUILD_TYPE=Release '-DCMAKE_CXX_FLAGS_RELEASE=-O2 -DNDEBUG' -DHP_BUILD_DECOY_CAP_EXPERIMENT=ON",
+  "compiler_flags": [
+    "-O2",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-std=c++17"
+  ],
+  "base_commit": "526c20d00dcbed46d2f962ac062323c398f7c74e",
+  "tracked_diff_sha256": "e82ca1d02ea7fcc382d38b713f2588910f7412a32ecf9f924393dd3d014c4df1",
+  "script_sha256": "7780c929b0a873266d388a96073284f5f89c07e4c0a6d25d1c6ac9b9a82e1e51",
+  "binary_sha256": "d79e589ea9f6c9ee64a76858ef5e0894edafc4157a7a524732adc7ddeda00e3a",
+  "caps": [
+    1,
+    16,
+    32
+  ],
+  "warmup": 0,
+  "repeat": 1,
+  "pilot": true,
+  "seed": 1407,
+  "fixture_requests_per_trial": 40,
+  "normal_paths": [
+    "/public",
+    "/files?name=readme.txt"
+  ],
+  "probe_pairs_per_trial": 5,
+  "pair_interval_s": 0.04,
+  "bind": "127.0.0.1",
+  "idle_timeout_s": 10,
+  "decoy_lifetime_s": 120,
+  "exclusion": "No completed measurement trial excluded. Latency uses correct responses only; failures are counted. CPU is missing if endpoint process sets differ."
+}

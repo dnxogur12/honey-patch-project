@@ -8,6 +8,9 @@
 
 namespace hp::hpfork {
 
+constexpr int kDefaultDecoyCap = 16;
+constexpr int kMaximumDecoyCap = 32;
+
 enum class ForkResult {
     Parent,        // Main 프로세스: 연결을 넘김(client_fd 닫힘, ctx.handed_off=true)
     Child,         // 새로 생성된 Decoy 프로세스 (listen_fd 닫힘, ctx.role=Decoy)
@@ -18,7 +21,7 @@ enum class ForkResult {
 // 서버 시작 시 1회 호출 (hp_init 대응).
 // SIGCHLD 핸들러를 등록해 종료된 Decoy 자식을 회수하고, 종료 사유·세션 시간을 로그로 남긴다.
 //   예) [FORK] conn=2 decoy pid=5271 ended: exit code=0 duration=3.214s
-void init();
+void init(int max_decoys = kDefaultDecoyCap);
 
 // 패치 지점에서 공격 탐지 시 호출 (hp_fork 대응).
 // fork() 직후 부모·자식이 각자 불필요한 소켓 FD를 정리한다.

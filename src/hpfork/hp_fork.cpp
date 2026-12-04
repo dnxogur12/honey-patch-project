@@ -18,10 +18,7 @@ namespace hp::hpfork {
 
 namespace {
 constexpr unsigned kDecoyMaxLifetimeSec = 120;  // Decoy 자식 최대 수명 (SIGALRM 기본 동작 = 종료)
-// 동시에 살아 있을 수 있는 Decoy 최대 수 (= 세션 표 크기).
-// 공격이 몰려 fork가 무한히 일어나면 프로세스 수가 폭증해 서버 전체가 죽을 수 있으므로 상한을 둔다.
-// 표가 꽉 차면 fork하지 않고 Failed를 반환 → app이 일반 패치(403)로 대체 응답한다.
-constexpr int kMaxConcurrentDecoys = 16;
+int g_max_decoys = kDefaultDecoyCap;
 
 // ---------------------------------------------------------------------------
 // 살아 있는 Decoy 세션 표 (부모 프로세스 전용)
@@ -35,10 +32,9 @@ struct DecoySlot {
     std::uint64_t conn_id = 0;
     timespec start{};  // fork 직전 시각 (CLOCK_MONOTONIC)
 };
-DecoySlot g_slots[kMaxConcurrentDecoys];
+DecoySlot g_slots[kMaximumDecoyCap];
 
-// SIGCHLD 핸들러 등록에 성공했는지. 실패해 SIG_IGN으로 대체된 경우에는 칸이 비워지지 않으므로
-// 개수 제한을 적용하지 않는다 (적용하면 16번 공격 후 영원히 403만 나감).
+// 세션 회수를 보장할 수 있을 때만 Decoy 분기를 허용한다.
 bool g_reaper_installed = false;
 
 // 핸들러에서 로그 메시지를 만들기 위한 고정 버퍼 (std::string 대신)
@@ -133,8 +129,8 @@ void on_sigchld(int) {
 
 // 빈 칸 찾기. SIGCHLD가 막힌 상태에서만 호출할 것. 표가 꽉 찼으면 nullptr.
 DecoySlot* find_free_slot() {
-    for (auto& s : g_slots) {
-        if (s.pid == 0) return &s;
+    for (int i = 0; i < g_max_decoys; ++i) {
+        if (g_slots[i].pid == 0) return &g_slots[i];
     }
     return nullptr;
 }
@@ -191,7 +187,8 @@ void isolate_decoy(const std::string& conn) {
 }
 }  // namespace
 
-void init() {
+void init(int max_decoys) {
+    g_max_decoys = max_decoys;
     struct sigaction sa {};
     sa.sa_handler = on_sigchld;
     sigemptyset(&sa.sa_mask);
@@ -215,6 +212,10 @@ ForkResult fork_decoy(ConnContext& ctx) {
         logger::write("FORK", conn + " already in decoy, no re-fork");
         return ForkResult::AlreadyDecoy;
     }
+    if (!g_reaper_installed) {
+        logger::write("FORK", conn + " reaper unavailable, no fork");
+        return ForkResult::Failed;
+    }
 
     // fork ~ 세션 표 등록까지 SIGCHLD를 잠깐 막는다.
     // 막지 않으면 자식이 즉시 끝났을 때, 부모가 표에 등록하기도 전에 핸들러가 실행되어
@@ -227,9 +228,9 @@ ForkResult fork_decoy(ConnContext& ctx) {
     // 동시 Decoy 수 제한: fork하기 "전에" 빈 칸이 있는지 확인한다.
     // (fork 후에 확인하면 이미 만든 자식을 다시 죽여야 하므로)
     DecoySlot* slot = find_free_slot();
-    if (!slot && g_reaper_installed) {
+    if (!slot) {
         ::sigprocmask(SIG_SETMASK, &old_mask, nullptr);
-        logger::write("FORK", conn + " decoy limit reached (" + std::to_string(kMaxConcurrentDecoys) +
+        logger::write("FORK", conn + " decoy limit reached (" + std::to_string(g_max_decoys) +
                                   " alive), no fork");
         return ForkResult::Failed;
     }
@@ -261,11 +262,9 @@ ForkResult fork_decoy(ConnContext& ctx) {
     }
 
     // ---- 부모 (Main) ----
-    if (slot) {  // 핸들러 등록 실패(SIG_IGN 대체) 상태에서 표가 꽉 찼을 때만 nullptr
-        slot->pid = pid;
-        slot->conn_id = ctx.conn_id;
-        slot->start = start;
-    }
+    slot->pid = pid;
+    slot->conn_id = ctx.conn_id;
+    slot->start = start;
 
     // 공격 연결은 자식 소유가 되었으므로 부모 쪽 FD를 닫는다.
     // (부모가 계속 열고 있으면 자식이 종료해도 TCP 연결이 닫히지 않음)

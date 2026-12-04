@@ -49,8 +49,25 @@ curl -v 'http://127.0.0.1:8080/files?name=../secret.txt'     # 위반
 curl -v 'http://127.0.0.1:8080/files?name=..%2Fsecret.txt'   # 경계
 ```
 
-서버 옵션: `--mode`, `--port`, `--root DIR`(기본 `www`), `--bind ADDR`(기본 `127.0.0.1`), `--log FILE`.
+서버 옵션: `--mode`, `--port`, `--root DIR`(기본 `www`), `--bind ADDR`(기본 `127.0.0.1`), `--log FILE`, `--max-decoys N`(1~32, 기본 16).
 방어자 로그는 stderr에 출력되고, `--log`를 주면 파일에도 저장됩니다.
+
+### 14주차 Decoy 상한 실험
+
+Linux 및 Python 3.10 이상에서 저장소 루트를 기준으로 실행합니다. 실험용 실행 파일은 127.0.0.1에서만 구동되며, 합성 이벤트를 운영 서버와 동일한 Decoy 분기·Redaction 경로에 전달합니다. 상한별로 같은 40세션을 투입하고 정상 요청 10건을 측정합니다.
+
+```bash
+cmake -S . -B build/week14 -DCMAKE_BUILD_TYPE=Release \
+  '-DCMAKE_CXX_FLAGS_RELEASE=-O2 -DNDEBUG' -DHP_BUILD_DECOY_CAP_EXPERIMENT=ON
+cmake --build build/week14
+python3 scripts/exp_decoy_cap.py --pilot --out results/week14-pilot-local
+python3 scripts/exp_decoy_cap.py --out results/week14-main-local
+```
+
+본 측정은 기본적으로 상한 1·2·4·8·16·32에서 각각 워밍업 3회와 측정 30회를 실행합니다. 한 조건만 측정하려면 `--cap 16 --repeat 30`을 붙입니다. `--out`에는 새 디렉터리를 지정합니다.
+
+- [예비 측정](results/week14/pilot-final) 및 [본 측정 결과](results/week14/main). 각 폴더의 `environment.json`에 실행 환경을 기록했습니다.
+- `trials.csv`는 시행별 집계, `trials.jsonl`은 요청별 원자료, `summary.json`은 본 측정 요약입니다. 제출본의 `logs.tar`에는 각 시행의 압축 로그가 들어 있습니다.
 
 ## 3. 프로젝트 구조
 

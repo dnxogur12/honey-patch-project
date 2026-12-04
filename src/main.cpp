@@ -1,7 +1,9 @@
 // 진입점: 인자 파싱 → 모듈 초기화 → HTTP 서버 실행
 #include <cstdio>
 #include <cstdlib>
+#include <charconv>
 #include <string>
+#include <string_view>
 
 #include "app/app.h"
 #include "common/logger.h"
@@ -13,7 +15,8 @@ namespace {
 void usage(const char* prog) {
     std::fprintf(stderr,
                  "usage: %s [--mode unpatched|patched|honeypatch] [--port N] [--root DIR]\n"
-                 "          [--bind ADDR] [--log FILE]\n"
+                 "          [--bind ADDR] [--log FILE] [--max-decoys 1..32]\n"
+                 "  default max-decoys: 16\n"
                  "  defaults: --mode honeypatch --port 8080 --root www --bind 127.0.0.1\n",
                  prog);
 }
@@ -33,6 +36,7 @@ int main(int argc, char** argv) {
     hp::http::ServerConfig cfg;
     std::string root = "www";  // 저장소 루트 기준 상대 경로
     std::string log_path;
+    int max_decoys = hp::hpfork::kDefaultDecoyCap;
 
     for (int i = 1; i < argc; ++i) {
         std::string a = argv[i];
@@ -47,14 +51,29 @@ int main(int argc, char** argv) {
             cfg.bind_addr = argv[++i];
         } else if (a == "--log" && has_val) {
             log_path = argv[++i];
+        } else if (a == "--max-decoys" && has_val) {
+            const std::string_view value = argv[++i];
+            const auto end = value.data() + value.size();
+            const auto result = std::from_chars(value.data(), end, max_decoys);
+            if (result.ec != std::errc{} || result.ptr != end ||
+                max_decoys < 1 || max_decoys > hp::hpfork::kMaximumDecoyCap) {
+                usage(argv[0]);
+                return 2;
+            }
         } else {
             usage(argv[0]);
             return 2;
         }
     }
 
+#ifdef HP_DECOY_CAP_EXPERIMENT
+    if (cfg.bind_addr != "127.0.0.1" || mode != hp::Mode::HoneyPatch) {
+        std::fputs("Decoy cap experiment requires loopback and honeypatch mode\n", stderr);
+        return 2;
+    }
+#endif
     hp::logger::init(log_path);
-    hp::hpfork::init();
+    hp::hpfork::init(max_decoys);
     hp::app::App app(mode, root);
 
     return hp::http::run_server(cfg, [&app](const hp::HttpRequest& req, hp::ConnContext& ctx) {

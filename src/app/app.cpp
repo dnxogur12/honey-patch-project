@@ -51,6 +51,14 @@ App::App(Mode mode, std::string root) : mode_(mode), root_(std::move(root)) {
 
 HttpResponse App::handle(const HttpRequest& req, ConnContext& ctx) {
     if (req.method != "GET") return make(405, "method not allowed\n");
+#ifdef HP_DECOY_CAP_EXPERIMENT
+    if (req.path == "/__experiment/decoy") {
+        // 합성 판정을 같은 분기·Redaction 흐름에 전달한다.
+        HttpRequest synthetic = req;
+        synthetic.query = {{"name", "admin_token"}};
+        return honeypatch_branch(synthetic, ctx);
+    }
+#endif
     if (req.path == "/") return make(200, "routes: /public, /files?name=readme.txt\n");
     if (req.path == "/public") {
         if (auto s = read_file(root_ + "/public/index.html")) return make(200, *s, "text/html; charset=utf-8");
@@ -95,6 +103,9 @@ HttpResponse App::honeypatch_branch(const HttpRequest& req, ConnContext& ctx) {
             [[fallthrough]];
         case hpfork::ForkResult::AlreadyDecoy:
             // hp_skip 대응: 거부 처리를 건너뛰고 공격이 성공한 것처럼 응답
+#ifdef HP_DECOY_CAP_EXPERIMENT
+            if (req.path == "/__experiment/decoy") return decoy::fake_success(req, secrets_);
+#endif
             return decoy::fake_success(req, secrets_, root_);
     }
     return make(500, "unreachable\n");

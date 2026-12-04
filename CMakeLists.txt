@@ -36,6 +36,13 @@ target_link_libraries(hp_app PUBLIC hp_detect hp_fork hp_decoy)
 add_executable(honeypatch_server src/main.cpp)
 target_link_libraries(honeypatch_server PRIVATE hp_app hp_http)
 
+option(HP_BUILD_DECOY_CAP_EXPERIMENT "Build the loopback Decoy cap fixture" OFF)
+if(HP_BUILD_DECOY_CAP_EXPERIMENT)
+  add_executable(honeypatch_experiment src/main.cpp src/app/app.cpp)
+  target_compile_definitions(honeypatch_experiment PRIVATE HP_DECOY_CAP_EXPERIMENT)
+  target_link_libraries(honeypatch_experiment PRIVATE hp_http hp_detect hp_fork hp_decoy)
+endif()
+
 # ---------------------------------------------------------------------------
 # 테스트: 단위 테스트(C++) + 고정 검증 사례 3종(Python, 3개 모드)
 # ---------------------------------------------------------------------------
