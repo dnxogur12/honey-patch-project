@@ -66,8 +66,9 @@ python3 scripts/exp_decoy_cap.py --out results/week14-main-local
 
 본 측정은 기본적으로 상한 1·2·4·8·16·32에서 각각 워밍업 3회와 측정 30회를 실행합니다. 한 조건만 측정하려면 `--cap 16 --repeat 30`을 붙입니다. `--out`에는 새 디렉터리를 지정합니다.
 
-- [예비 측정](results/week14/pilot-final) 및 [본 측정 결과](results/week14/main). 각 폴더의 `environment.json`에 실행 환경을 기록했습니다.
-- `trials.csv`는 시행별 집계, `trials.jsonl`은 요청별 원자료, `summary.json`은 본 측정 요약입니다. 제출본의 `logs.tar`에는 각 시행의 압축 로그가 들어 있습니다.
+측정 출력은 `--out`으로 지정한 로컬 디렉터리에 저장됩니다. `results/`는 Git 추적에서 제외합니다.
+`environment.json`은 실행 환경, `trials.csv`는 시행별 집계, `trials.jsonl`은 요청별 원자료,
+`summary.json`은 본 측정 요약, `logs/`는 시행별 실행 로그입니다.
 
 ## 3. 프로젝트 구조
 

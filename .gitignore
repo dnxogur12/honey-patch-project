@@ -1,9 +1,4 @@
 build/
-results/*
-!results/week14/
-results/week14/*
-!results/week14/pilot-final/
-!results/week14/main/
-results/week14/*/logs/
+results/
 report/final_report.pdf
 .cache/
