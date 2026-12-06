@@ -232,7 +232,7 @@ def metadata(args, caps):
                            if arg.startswith(("-O", "-std=", "-D", "-W"))],
         "base_commit": run_text("git", "rev-parse", "HEAD"),
         "tracked_diff_sha256": hashlib.sha256(tracked).hexdigest(),
-        "script_sha256": sha256(ROOT / "scripts/exp_decoy_cap.py"),
+        "script_sha256": sha256(ROOT / "experiments/exp_decoy_cap.py"),
         "binary_sha256": sha256(ROOT / BINARY),
         "caps": caps, "warmup": 0 if args.pilot else args.warmup,
         "repeat": 1 if args.pilot else args.repeat,
