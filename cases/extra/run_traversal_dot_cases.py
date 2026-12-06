@@ -210,7 +210,7 @@ def main() -> int:
     )
     parser.add_argument(
         "--out",
-        default=os.path.join(ROOT_DIR, "results", "extra_taehyuk"),
+        default=os.path.join(ROOT_DIR, "results", "extra13_traversal"),
         help="결과 저장 경로",
     )
     parser.add_argument(
