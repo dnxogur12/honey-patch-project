@@ -1,0 +1,7 @@
+2026-12-07 05:07:18 [pid=3922] [APP] mode=patched root=<repo>/www
+2026-12-07 05:07:19 [pid=3922] [HTTP] listening on 127.0.0.1:36397
+2026-12-07 05:07:19 [pid=3922] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:07:19 [pid=3922] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:07:19 [pid=3922] [HTTP] conn=2 GET /public
+2026-12-07 05:07:29 [pid=3922] [HTTP] conn=3 accepted from 127.0.0.1
+2026-12-07 05:07:29 [pid=3922] [HTTP] conn=3 GET /public

@@ -1,0 +1,5 @@
+2026-12-07 05:07:08 [pid=3917] [APP] mode=unpatched root=<repo>/www
+2026-12-07 05:07:08 [pid=3917] [HTTP] listening on 127.0.0.1:43977
+2026-12-07 05:07:08 [pid=3917] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:07:08 [pid=3917] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:07:08 [pid=3917] [HTTP] conn=2 GET /files?name=symlink_test.txt

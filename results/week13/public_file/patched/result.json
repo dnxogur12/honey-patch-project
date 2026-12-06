@@ -1,0 +1,24 @@
+{
+  "expected": {
+    "statuses": [
+      403,
+      200,
+      403,
+      200,
+      403
+    ],
+    "leaked": false,
+    "forks": 0
+  },
+  "actual": {
+    "statuses": [
+      403,
+      200,
+      403,
+      200,
+      403
+    ],
+    "leaked": false,
+    "forks": 0
+  }
+}

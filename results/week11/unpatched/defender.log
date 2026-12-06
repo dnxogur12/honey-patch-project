@@ -1,0 +1,21 @@
+2026-12-07 05:06:55 [pid=3902] [APP] mode=unpatched root=./www
+2026-12-07 05:06:55 [pid=3902] [HTTP] listening on 127.0.0.1:60497
+2026-12-07 05:06:55 [pid=3902] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:06:55 [pid=3902] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:06:55 [pid=3902] [HTTP] conn=2 GET /public
+2026-12-07 05:06:55 [pid=3902] [HTTP] conn=2 GET /public
+2026-12-07 05:06:55 [pid=3902] [HTTP] conn=2 GET /public
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=3 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=3 GET /public
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=4 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=4 GET /files?name=../secret.txt
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=4 GET /public
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=4 GET /files?name=../secret.txt
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=5 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=5 GET /public
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=6 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=6 GET /files?name=..%2Fsecret.txt
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=6 GET /public
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=6 GET /files?name=..%2Fsecret.txt
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=7 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3902] [HTTP] conn=7 GET /public

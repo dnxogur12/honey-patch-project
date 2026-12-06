@@ -1,0 +1,7 @@
+2026-12-07 05:07:29 [pid=3927] [APP] mode=honeypatch root=<repo>/www
+2026-12-07 05:07:29 [pid=3927] [HTTP] listening on 127.0.0.1:36517
+2026-12-07 05:07:29 [pid=3927] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:07:29 [pid=3927] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:07:29 [pid=3927] [HTTP] conn=2 GET /public
+2026-12-07 05:07:39 [pid=3927] [HTTP] conn=3 accepted from 127.0.0.1
+2026-12-07 05:07:39 [pid=3927] [HTTP] conn=3 GET /public

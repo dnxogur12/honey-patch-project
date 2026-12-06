@@ -1,0 +1,43 @@
+2026-12-07 05:06:56 [pid=3904] [APP] mode=honeypatch root=./www
+2026-12-07 05:06:56 [pid=3904] [HTTP] listening on 127.0.0.1:33549
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=2 GET /public
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=2 GET /public
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=2 GET /public
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=3 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=3 GET /public
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=4 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=4 GET /files?name=../secret.txt
+2026-12-07 05:06:56 [pid=3904] [DETECT] conn=4 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 05:06:56 [pid=3904] [FORK] conn=4 handed off to decoy pid=3905
+2026-12-07 05:06:56 [pid=3905] [FORK] conn=4 decoy child started
+2026-12-07 05:06:56 [pid=3905] [FORK] conn=4 decoy isolation: cpu_sec=5 mem_bytes=268435456 nofile=16 nproc=0 core=0 no_new_privs=1
+2026-12-07 05:06:56 [pid=3905] [DECOY] redacted 2 secret entries
+2026-12-07 05:06:56 [pid=3905] [DECOY] fake response status=200 target=../secret.txt
+2026-12-07 05:06:56 [pid=3905] [HTTP] conn=4 GET /public
+2026-12-07 05:06:56 [pid=3905] [HTTP] conn=4 GET /files?name=../secret.txt
+2026-12-07 05:06:56 [pid=3905] [DETECT] conn=4 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 05:06:56 [pid=3905] [FORK] conn=4 already in decoy, no re-fork
+2026-12-07 05:06:56 [pid=3905] [DECOY] fake response status=200 target=../secret.txt
+2026-12-07 05:06:56 [pid=3905] [HTTP] conn=4 decoy session closed
+2026-12-07 05:06:56 [pid=3904] [FORK] conn=4 decoy pid=3905 ended: exit code=0 duration=0.003s
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=5 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=5 GET /public
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=6 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=6 GET /files?name=..%2Fsecret.txt
+2026-12-07 05:06:56 [pid=3904] [DETECT] conn=6 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 05:06:56 [pid=3904] [FORK] conn=6 handed off to decoy pid=3906
+2026-12-07 05:06:56 [pid=3906] [FORK] conn=6 decoy child started
+2026-12-07 05:06:56 [pid=3906] [FORK] conn=6 decoy isolation: cpu_sec=5 mem_bytes=268435456 nofile=16 nproc=0 core=0 no_new_privs=1
+2026-12-07 05:06:56 [pid=3906] [DECOY] redacted 2 secret entries
+2026-12-07 05:06:56 [pid=3906] [DECOY] fake response status=200 target=../secret.txt
+2026-12-07 05:06:56 [pid=3906] [HTTP] conn=6 GET /public
+2026-12-07 05:06:56 [pid=3906] [HTTP] conn=6 GET /files?name=..%2Fsecret.txt
+2026-12-07 05:06:56 [pid=3906] [DETECT] conn=6 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 05:06:56 [pid=3906] [FORK] conn=6 already in decoy, no re-fork
+2026-12-07 05:06:56 [pid=3906] [DECOY] fake response status=200 target=../secret.txt
+2026-12-07 05:06:56 [pid=3906] [HTTP] conn=6 decoy session closed
+2026-12-07 05:06:56 [pid=3904] [FORK] conn=6 decoy pid=3906 ended: exit code=0 duration=0.002s
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=7 accepted from 127.0.0.1
+2026-12-07 05:06:56 [pid=3904] [HTTP] conn=7 GET /public

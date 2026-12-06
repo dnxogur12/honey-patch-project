@@ -1,0 +1,23 @@
+2026-12-07 05:07:04 [pid=3912] [APP] mode=honeypatch root=<repo>/www
+2026-12-07 05:07:04 [pid=3912] [HTTP] listening on 127.0.0.1:49633
+2026-12-07 05:07:04 [pid=3912] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:07:04 [pid=3912] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:07:04 [pid=3912] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 05:07:04 [pid=3912] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 05:07:04 [pid=3912] [FORK] conn=2 handed off to decoy pid=3913
+2026-12-07 05:07:04 [pid=3913] [FORK] conn=2 decoy child started
+2026-12-07 05:07:04 [pid=3913] [FORK] conn=2 decoy isolation: cpu_sec=5 mem_bytes=268435456 nofile=16 nproc=0 core=0 no_new_privs=1
+2026-12-07 05:07:04 [pid=3913] [DECOY] redacted 2 secret entries
+2026-12-07 05:07:04 [pid=3913] [DECOY] fake response status=200 target=../secret.txt
+2026-12-07 05:07:04 [pid=3913] [HTTP] conn=2 GET /public
+2026-12-07 05:07:04 [pid=3913] [HTTP] conn=2 GET /files?name=../public/index.html
+2026-12-07 05:07:04 [pid=3913] [DETECT] conn=2 attack name="../public/index.html" reason=path escapes base dir after normalization
+2026-12-07 05:07:04 [pid=3913] [FORK] conn=2 already in decoy, no re-fork
+2026-12-07 05:07:04 [pid=3913] [DECOY] fake response status=200 target=../public/index.html
+2026-12-07 05:07:04 [pid=3913] [HTTP] conn=2 GET /files?name=readme.txt
+2026-12-07 05:07:04 [pid=3913] [HTTP] conn=2 GET /files?name=../../www/files/readme.txt
+2026-12-07 05:07:04 [pid=3913] [DETECT] conn=2 attack name="../../www/files/readme.txt" reason=path escapes data root
+2026-12-07 05:07:04 [pid=3913] [FORK] conn=2 already in decoy, no re-fork
+2026-12-07 05:07:04 [pid=3913] [DECOY] fake response status=200 target=../../www/files/readme.txt
+2026-12-07 05:07:04 [pid=3913] [HTTP] conn=2 decoy session closed
+2026-12-07 05:07:04 [pid=3912] [FORK] conn=2 decoy pid=3913 ended: exit code=0 duration=0.003s

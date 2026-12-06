@@ -1,0 +1,1215 @@
+2026-12-07 05:08:10 [pid=3940] [APP] mode=unpatched root=<repo>/www
+2026-12-07 05:08:10 [pid=3940] [HTTP] listening on 127.0.0.1:57911
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=3 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=3 GET /files?name=readme.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=4 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=4 GET /files?name=../secret.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=5 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=5 GET /files?name=readme.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=6 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=6 GET /files?name=../secret.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=7 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=7 GET /files?name=readme.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=8 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=8 GET /files?name=../secret.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=9 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=9 GET /files?name=readme.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=10 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=10 GET /files?name=../secret.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=11 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=11 GET /files?name=readme.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=12 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=12 GET /files?name=../secret.txt
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=13 accepted from 127.0.0.1
+2026-12-07 05:08:10 [pid=3940] [HTTP] conn=13 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=14 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=14 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=15 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=15 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=16 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=16 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=17 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=17 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=18 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=18 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=19 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=19 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=20 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=20 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=21 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=21 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=22 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=22 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=23 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=23 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=24 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=24 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=25 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=25 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=26 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=26 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=27 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=27 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=28 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=28 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=29 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=29 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=30 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=30 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=31 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=31 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=32 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=32 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=33 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=33 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=34 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=34 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=35 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=35 GET /files?name=readme.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=36 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=36 GET /files?name=../secret.txt
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=37 accepted from 127.0.0.1
+2026-12-07 05:08:11 [pid=3940] [HTTP] conn=37 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=38 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=38 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=39 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=39 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=40 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=40 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=41 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=41 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=42 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=42 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=43 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=43 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=44 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=44 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=45 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=45 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=46 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=46 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=47 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=47 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=48 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=48 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=49 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=49 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=50 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=50 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=51 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=51 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=52 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=52 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=53 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=53 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=54 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=54 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=55 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=55 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=56 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=56 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=57 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=57 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=58 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=58 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=59 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=59 GET /files?name=readme.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=60 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=60 GET /files?name=../secret.txt
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=61 accepted from 127.0.0.1
+2026-12-07 05:08:12 [pid=3940] [HTTP] conn=61 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=62 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=62 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=63 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=63 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=64 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=64 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=65 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=65 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=66 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=66 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=67 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=67 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=68 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=68 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=69 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=69 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=70 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=70 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=71 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=71 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=72 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=72 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=73 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=73 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=74 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=74 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=75 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=75 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=76 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=76 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=77 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=77 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=78 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=78 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=79 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=79 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=80 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=80 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=81 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=81 GET /files?name=readme.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=82 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=82 GET /files?name=../secret.txt
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=83 accepted from 127.0.0.1
+2026-12-07 05:08:13 [pid=3940] [HTTP] conn=83 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=84 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=84 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=85 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=85 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=86 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=86 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=87 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=87 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=88 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=88 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=89 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=89 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=90 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=90 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=91 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=91 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=92 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=92 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=93 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=93 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=94 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=94 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=95 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=95 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=96 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=96 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=97 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=97 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=98 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=98 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=99 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=99 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=100 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=100 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=101 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=101 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=102 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=102 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=103 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=103 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=104 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=104 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=105 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=105 GET /files?name=readme.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=106 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=106 GET /files?name=../secret.txt
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=107 accepted from 127.0.0.1
+2026-12-07 05:08:14 [pid=3940] [HTTP] conn=107 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=108 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=108 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=109 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=109 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=110 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=110 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=111 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=111 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=112 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=112 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=113 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=113 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=114 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=114 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=115 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=115 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=116 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=116 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=117 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=117 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=118 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=118 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=119 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=119 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=120 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=120 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=121 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=121 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=122 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=122 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=123 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=123 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=124 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=124 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=125 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=125 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=126 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=126 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=127 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=127 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=128 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=128 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=129 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=129 GET /files?name=readme.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=130 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=130 GET /files?name=../secret.txt
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=131 accepted from 127.0.0.1
+2026-12-07 05:08:15 [pid=3940] [HTTP] conn=131 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=132 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=132 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=133 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=133 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=134 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=134 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=135 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=135 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=136 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=136 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=137 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=137 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=138 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=138 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=139 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=139 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=140 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=140 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=141 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=141 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=142 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=142 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=143 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=143 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=144 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=144 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=145 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=145 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=146 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=146 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=147 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=147 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=148 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=148 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=149 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=149 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=150 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=150 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=151 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=151 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=152 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=152 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=153 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=153 GET /files?name=readme.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=154 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=154 GET /files?name=../secret.txt
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=155 accepted from 127.0.0.1
+2026-12-07 05:08:16 [pid=3940] [HTTP] conn=155 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=156 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=156 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=157 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=157 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=158 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=158 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=159 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=159 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=160 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=160 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=161 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=161 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=162 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=162 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=163 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=163 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=164 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=164 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=165 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=165 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=166 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=166 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=167 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=167 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=168 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=168 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=169 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=169 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=170 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=170 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=171 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=171 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=172 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=172 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=173 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=173 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=174 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=174 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=175 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=175 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=176 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=176 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=177 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=177 GET /files?name=readme.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=178 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=178 GET /files?name=../secret.txt
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=179 accepted from 127.0.0.1
+2026-12-07 05:08:17 [pid=3940] [HTTP] conn=179 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=180 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=180 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=181 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=181 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=182 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=182 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=183 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=183 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=184 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=184 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=185 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=185 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=186 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=186 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=187 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=187 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=188 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=188 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=189 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=189 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=190 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=190 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=191 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=191 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=192 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=192 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=193 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=193 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=194 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=194 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=195 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=195 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=196 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=196 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=197 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=197 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=198 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=198 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=199 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=199 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=200 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=200 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=201 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=201 GET /files?name=readme.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=202 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=202 GET /files?name=../secret.txt
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=203 accepted from 127.0.0.1
+2026-12-07 05:08:18 [pid=3940] [HTTP] conn=203 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=204 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=204 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=205 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=205 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=206 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=206 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=207 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=207 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=208 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=208 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=209 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=209 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=210 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=210 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=211 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=211 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=212 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=212 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=213 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=213 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=214 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=214 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=215 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=215 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=216 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=216 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=217 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=217 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=218 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=218 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=219 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=219 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=220 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=220 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=221 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=221 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=222 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=222 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=223 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=223 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=224 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=224 GET /files?name=../secret.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=225 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=225 GET /files?name=readme.txt
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=226 accepted from 127.0.0.1
+2026-12-07 05:08:19 [pid=3940] [HTTP] conn=226 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=227 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=227 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=228 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=228 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=229 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=229 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=230 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=230 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=231 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=231 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=232 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=232 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=233 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=233 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=234 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=234 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=235 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=235 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=236 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=236 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=237 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=237 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=238 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=238 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=239 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=239 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=240 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=240 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=241 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=241 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=242 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=242 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=243 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=243 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=244 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=244 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=245 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=245 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=246 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=246 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=247 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=247 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=248 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=248 GET /files?name=../secret.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=249 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=249 GET /files?name=readme.txt
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=250 accepted from 127.0.0.1
+2026-12-07 05:08:20 [pid=3940] [HTTP] conn=250 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=251 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=251 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=252 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=252 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=253 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=253 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=254 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=254 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=255 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=255 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=256 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=256 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=257 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=257 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=258 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=258 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=259 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=259 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=260 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=260 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=261 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=261 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=262 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=262 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=263 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=263 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=264 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=264 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=265 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=265 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=266 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=266 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=267 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=267 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=268 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=268 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=269 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=269 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=270 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=270 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=271 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=271 GET /files?name=readme.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=272 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=272 GET /files?name=../secret.txt
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=273 accepted from 127.0.0.1
+2026-12-07 05:08:21 [pid=3940] [HTTP] conn=273 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=274 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=274 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=275 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=275 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=276 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=276 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=277 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=277 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=278 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=278 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=279 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=279 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=280 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=280 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=281 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=281 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=282 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=282 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=283 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=283 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=284 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=284 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=285 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=285 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=286 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=286 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=287 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=287 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=288 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=288 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=289 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=289 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=290 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=290 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=291 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=291 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=292 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=292 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=293 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=293 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=294 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=294 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=295 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=295 GET /files?name=readme.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=296 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=296 GET /files?name=../secret.txt
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=297 accepted from 127.0.0.1
+2026-12-07 05:08:22 [pid=3940] [HTTP] conn=297 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=298 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=298 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=299 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=299 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=300 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=300 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=301 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=301 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=302 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=302 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=303 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=303 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=304 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=304 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=305 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=305 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=306 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=306 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=307 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=307 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=308 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=308 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=309 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=309 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=310 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=310 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=311 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=311 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=312 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=312 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=313 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=313 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=314 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=314 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=315 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=315 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=316 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=316 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=317 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=317 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=318 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=318 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=319 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=319 GET /files?name=readme.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=320 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=320 GET /files?name=../secret.txt
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=321 accepted from 127.0.0.1
+2026-12-07 05:08:23 [pid=3940] [HTTP] conn=321 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=322 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=322 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=323 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=323 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=324 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=324 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=325 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=325 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=326 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=326 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=327 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=327 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=328 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=328 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=329 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=329 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=330 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=330 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=331 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=331 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=332 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=332 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=333 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=333 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=334 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=334 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=335 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=335 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=336 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=336 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=337 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=337 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=338 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=338 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=339 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=339 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=340 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=340 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=341 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=341 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=342 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=342 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=343 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=343 GET /files?name=readme.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=344 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=344 GET /files?name=../secret.txt
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=345 accepted from 127.0.0.1
+2026-12-07 05:08:24 [pid=3940] [HTTP] conn=345 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=346 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=346 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=347 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=347 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=348 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=348 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=349 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=349 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=350 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=350 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=351 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=351 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=352 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=352 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=353 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=353 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=354 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=354 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=355 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=355 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=356 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=356 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=357 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=357 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=358 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=358 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=359 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=359 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=360 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=360 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=361 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=361 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=362 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=362 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=363 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=363 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=364 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=364 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=365 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=365 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=366 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=366 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=367 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=367 GET /files?name=readme.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=368 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=368 GET /files?name=../secret.txt
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=369 accepted from 127.0.0.1
+2026-12-07 05:08:25 [pid=3940] [HTTP] conn=369 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=370 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=370 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=371 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=371 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=372 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=372 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=373 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=373 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=374 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=374 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=375 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=375 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=376 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=376 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=377 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=377 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=378 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=378 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=379 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=379 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=380 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=380 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=381 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=381 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=382 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=382 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=383 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=383 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=384 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=384 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=385 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=385 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=386 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=386 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=387 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=387 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=388 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=388 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=389 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=389 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=390 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=390 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=391 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=391 GET /files?name=readme.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=392 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=392 GET /files?name=../secret.txt
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=393 accepted from 127.0.0.1
+2026-12-07 05:08:26 [pid=3940] [HTTP] conn=393 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=394 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=394 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=395 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=395 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=396 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=396 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=397 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=397 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=398 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=398 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=399 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=399 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=400 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=400 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=401 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=401 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=402 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=402 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=403 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=403 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=404 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=404 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=405 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=405 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=406 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=406 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=407 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=407 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=408 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=408 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=409 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=409 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=410 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=410 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=411 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=411 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=412 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=412 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=413 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=413 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=414 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=414 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=415 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=415 GET /files?name=readme.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=416 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=416 GET /files?name=../secret.txt
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=417 accepted from 127.0.0.1
+2026-12-07 05:08:27 [pid=3940] [HTTP] conn=417 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=418 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=418 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=419 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=419 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=420 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=420 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=421 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=421 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=422 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=422 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=423 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=423 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=424 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=424 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=425 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=425 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=426 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=426 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=427 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=427 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=428 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=428 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=429 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=429 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=430 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=430 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=431 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=431 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=432 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=432 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=433 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=433 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=434 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=434 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=435 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=435 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=436 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=436 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=437 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=437 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=438 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=438 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=439 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=439 GET /files?name=readme.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=440 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=440 GET /files?name=../secret.txt
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=441 accepted from 127.0.0.1
+2026-12-07 05:08:28 [pid=3940] [HTTP] conn=441 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=442 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=442 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=443 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=443 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=444 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=444 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=445 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=445 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=446 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=446 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=447 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=447 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=448 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=448 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=449 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=449 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=450 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=450 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=451 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=451 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=452 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=452 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=453 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=453 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=454 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=454 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=455 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=455 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=456 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=456 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=457 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=457 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=458 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=458 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=459 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=459 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=460 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=460 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=461 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=461 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=462 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=462 GET /files?name=../secret.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=463 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=463 GET /files?name=readme.txt
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=464 accepted from 127.0.0.1
+2026-12-07 05:08:29 [pid=3940] [HTTP] conn=464 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=465 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=465 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=466 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=466 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=467 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=467 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=468 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=468 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=469 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=469 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=470 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=470 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=471 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=471 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=472 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=472 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=473 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=473 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=474 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=474 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=475 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=475 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=476 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=476 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=477 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=477 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=478 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=478 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=479 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=479 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=480 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=480 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=481 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=481 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=482 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=482 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=483 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=483 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=484 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=484 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=485 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=485 GET /files?name=readme.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=486 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=486 GET /files?name=../secret.txt
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=487 accepted from 127.0.0.1
+2026-12-07 05:08:30 [pid=3940] [HTTP] conn=487 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=488 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=488 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=489 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=489 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=490 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=490 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=491 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=491 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=492 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=492 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=493 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=493 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=494 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=494 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=495 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=495 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=496 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=496 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=497 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=497 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=498 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=498 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=499 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=499 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=500 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=500 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=501 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=501 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=502 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=502 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=503 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=503 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=504 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=504 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=505 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=505 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=506 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=506 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=507 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=507 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=508 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=508 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=509 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=509 GET /files?name=readme.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=510 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=510 GET /files?name=../secret.txt
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=511 accepted from 127.0.0.1
+2026-12-07 05:08:31 [pid=3940] [HTTP] conn=511 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=512 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=512 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=513 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=513 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=514 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=514 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=515 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=515 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=516 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=516 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=517 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=517 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=518 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=518 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=519 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=519 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=520 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=520 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=521 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=521 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=522 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=522 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=523 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=523 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=524 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=524 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=525 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=525 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=526 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=526 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=527 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=527 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=528 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=528 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=529 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=529 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=530 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=530 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=531 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=531 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=532 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=532 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=533 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=533 GET /files?name=readme.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=534 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=534 GET /files?name=../secret.txt
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=535 accepted from 127.0.0.1
+2026-12-07 05:08:32 [pid=3940] [HTTP] conn=535 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=536 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=536 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=537 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=537 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=538 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=538 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=539 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=539 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=540 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=540 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=541 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=541 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=542 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=542 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=543 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=543 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=544 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=544 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=545 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=545 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=546 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=546 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=547 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=547 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=548 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=548 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=549 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=549 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=550 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=550 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=551 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=551 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=552 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=552 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=553 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=553 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=554 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=554 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=555 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=555 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=556 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=556 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=557 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=557 GET /files?name=readme.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=558 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=558 GET /files?name=../secret.txt
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=559 accepted from 127.0.0.1
+2026-12-07 05:08:33 [pid=3940] [HTTP] conn=559 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=560 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=560 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=561 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=561 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=562 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=562 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=563 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=563 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=564 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=564 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=565 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=565 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=566 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=566 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=567 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=567 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=568 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=568 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=569 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=569 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=570 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=570 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=571 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=571 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=572 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=572 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=573 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=573 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=574 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=574 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=575 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=575 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=576 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=576 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=577 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=577 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=578 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=578 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=579 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=579 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=580 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=580 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=581 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=581 GET /files?name=readme.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=582 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=582 GET /files?name=../secret.txt
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=583 accepted from 127.0.0.1
+2026-12-07 05:08:34 [pid=3940] [HTTP] conn=583 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=584 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=584 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=585 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=585 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=586 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=586 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=587 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=587 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=588 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=588 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=589 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=589 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=590 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=590 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=591 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=591 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=592 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=592 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=593 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=593 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=594 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=594 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=595 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=595 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=596 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=596 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=597 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=597 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=598 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=598 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=599 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=599 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=600 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=600 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=601 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=601 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=602 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=602 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=603 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=603 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=604 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=604 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=605 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=605 GET /files?name=readme.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=606 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=606 GET /files?name=../secret.txt
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=607 accepted from 127.0.0.1
+2026-12-07 05:08:35 [pid=3940] [HTTP] conn=607 GET /files?name=readme.txt

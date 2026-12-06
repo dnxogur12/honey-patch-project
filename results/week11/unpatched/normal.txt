@@ -1,0 +1,12 @@
+> GET /public
+
+HTTP/1.1 200 OK
+Server: hp-server
+Content-Type: text/html; charset=utf-8
+Content-Length: 150
+Connection: keep-alive
+
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Public</title></head>
+<body><h1>Public page</h1><p>This is public content.</p></body></html>
+

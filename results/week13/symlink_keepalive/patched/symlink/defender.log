@@ -1,0 +1,6 @@
+2026-12-07 05:07:18 [pid=3921] [APP] mode=patched root=<repo>/www
+2026-12-07 05:07:18 [pid=3921] [HTTP] listening on 127.0.0.1:37635
+2026-12-07 05:07:18 [pid=3921] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:07:18 [pid=3921] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:07:18 [pid=3921] [HTTP] conn=2 GET /files?name=symlink_test.txt
+2026-12-07 05:07:18 [pid=3921] [DETECT] conn=2 attack name="symlink_test.txt" reason=symlink escapes base dir

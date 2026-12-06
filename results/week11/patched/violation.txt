@@ -1,0 +1,10 @@
+> GET /files?name=../secret.txt
+
+HTTP/1.1 403 Forbidden
+Server: hp-server
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+Connection: keep-alive
+
+forbidden
+

@@ -1,0 +1,5 @@
+2026-12-07 05:09:17 [pid=4254] [APP] mode=honeypatch root=/tmp/hp_traversal_z3uetpvj/www
+2026-12-07 05:09:17 [pid=4254] [HTTP] listening on 127.0.0.1:49811
+2026-12-07 05:09:17 [pid=4254] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:09:17 [pid=4254] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:09:17 [pid=4254] [HTTP] conn=2 GET /files?name=..secret.txt

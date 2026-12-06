@@ -1,0 +1,25 @@
+{
+  "mode": "honeypatch",
+  "case": "keepalive",
+  "passed": false,
+  "expected": {
+    "a_status": 200,
+    "b_status": 200,
+    "forks": 0,
+    "detected": false,
+    "b_delay_sec": "<= 2.0"
+  },
+  "actual": {
+    "a_status": 200,
+    "b_status": 200,
+    "b_delay_sec": 10.03,
+    "b_timed_out": false,
+    "a_after_b": null,
+    "forks": 0,
+    "detected": false
+  },
+  "reasons": [
+    "b_delay_sec: expected <= 2.0, got 10.03",
+    "근거: http_server.cpp는 단일 스레드로 serve_connection()에서 A의 recv()를 idle_timeout_sec(10초)까지 기다린 뒤에야 다음 accept()로 넘어감; B 응답 후 A 연결은 이미 끊김. README 7절 HTTP TODO에 '(필요 시) poll/epoll로 동시 연결 처리'로 남아 있음 → 분류 후보: 명세상 미지원(동시 연결 미구현). 원논문은 실제 서버(Apache 등)를 대상으로 해 동시 연결을 처리하므로 원논문 한계는 아님."
+  ]
+}

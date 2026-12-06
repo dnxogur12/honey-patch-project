@@ -1,0 +1,12 @@
+2026-12-07 05:07:04 [pid=3911] [APP] mode=patched root=<repo>/www
+2026-12-07 05:07:04 [pid=3911] [HTTP] listening on 127.0.0.1:49847
+2026-12-07 05:07:04 [pid=3911] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:07:04 [pid=3911] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:07:04 [pid=3911] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 05:07:04 [pid=3911] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 05:07:04 [pid=3911] [HTTP] conn=2 GET /public
+2026-12-07 05:07:04 [pid=3911] [HTTP] conn=2 GET /files?name=../public/index.html
+2026-12-07 05:07:04 [pid=3911] [DETECT] conn=2 attack name="../public/index.html" reason=path escapes base dir after normalization
+2026-12-07 05:07:04 [pid=3911] [HTTP] conn=2 GET /files?name=readme.txt
+2026-12-07 05:07:04 [pid=3911] [HTTP] conn=2 GET /files?name=../../www/files/readme.txt
+2026-12-07 05:07:04 [pid=3911] [DETECT] conn=2 attack name="../../www/files/readme.txt" reason=path escapes data root

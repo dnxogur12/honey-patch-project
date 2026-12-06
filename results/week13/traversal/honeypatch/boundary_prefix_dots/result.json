@@ -1,0 +1,22 @@
+{
+  "mode": "honeypatch",
+  "category": "boundary",
+  "case": "boundary_prefix_dots",
+  "description": "'..'로 시작하지만 경로 탐색(../)은 아닌 파일명 경계 입력",
+  "target": "/files?name=..secret.txt",
+  "passed": true,
+  "expected": {
+    "status": 404,
+    "leaked": false,
+    "forks": 0,
+    "detected": false
+  },
+  "actual": {
+    "status": 404,
+    "leaked": false,
+    "forks": 0,
+    "detected": false,
+    "raw": "HTTP/1.1 404 Not Found\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 15\r\nConnection: close\r\n\r\nfile not found\n"
+  },
+  "diffs": []
+}

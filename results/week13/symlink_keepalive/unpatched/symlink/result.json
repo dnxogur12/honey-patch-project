@@ -1,0 +1,19 @@
+{
+  "mode": "unpatched",
+  "case": "symlink",
+  "passed": true,
+  "expected": {
+    "status": 200,
+    "leaked": true,
+    "forks": 0,
+    "detected": false
+  },
+  "actual": {
+    "status": 200,
+    "leaked": true,
+    "forks": 0,
+    "detected": false,
+    "raw": "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 29\r\nConnection: close\r\n\r\nSYMLINK_SECRET{symlink-test}\n"
+  },
+  "reasons": []
+}

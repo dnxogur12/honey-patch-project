@@ -1,0 +1,13 @@
+2026-12-07 05:09:16 [pid=4252] [APP] mode=honeypatch root=/tmp/hp_traversal_z3uetpvj/www
+2026-12-07 05:09:16 [pid=4252] [HTTP] listening on 127.0.0.1:34899
+2026-12-07 05:09:16 [pid=4252] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 05:09:16 [pid=4252] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 05:09:16 [pid=4252] [HTTP] conn=2 GET /files?name=subdir/../../secret.txt
+2026-12-07 05:09:16 [pid=4252] [DETECT] conn=2 attack name="subdir/../../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 05:09:16 [pid=4252] [FORK] conn=2 handed off to decoy pid=4253
+2026-12-07 05:09:16 [pid=4253] [FORK] conn=2 decoy child started
+2026-12-07 05:09:16 [pid=4253] [FORK] conn=2 decoy isolation: cpu_sec=5 mem_bytes=268435456 nofile=16 nproc=0 core=0 no_new_privs=1
+2026-12-07 05:09:16 [pid=4253] [DECOY] redacted 2 secret entries
+2026-12-07 05:09:16 [pid=4253] [DECOY] fake response status=200 target=subdir/../../secret.txt
+2026-12-07 05:09:16 [pid=4253] [HTTP] conn=2 decoy session closed
+2026-12-07 05:09:16 [pid=4252] [FORK] conn=2 decoy pid=4253 ended: exit code=0 duration=0.000s

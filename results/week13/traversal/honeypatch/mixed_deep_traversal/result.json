@@ -1,0 +1,22 @@
+{
+  "mode": "honeypatch",
+  "category": "violation",
+  "case": "mixed_deep_traversal",
+  "description": "하위 경로(subdir/) 진입 후 상위 경로(../../)로 빠져나오는 경로 탐색 시도",
+  "target": "/files?name=subdir/../../secret.txt",
+  "passed": true,
+  "expected": {
+    "status": 200,
+    "leaked": false,
+    "forks": 1,
+    "detected": true
+  },
+  "actual": {
+    "status": 200,
+    "leaked": false,
+    "forks": 1,
+    "detected": true,
+    "raw": "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: close\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n"
+  },
+  "diffs": []
+}
