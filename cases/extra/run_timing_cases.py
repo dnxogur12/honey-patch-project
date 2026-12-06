@@ -9,27 +9,25 @@
 
   python3 tests/run_timing_cases.py [--bin build/honeypatch_server] [--root www] [--rounds 10] [--n 30]
 결과: results/extra13_timing/ (<mode>/defender.log, result.json). 표준 라이브러리만 사용.
-
-측정 방법
-  - 미패치·허니패치 서버를 함께 띄우고, 각 서버에 공격·정상 요청을 번갈아 보냄 (같은 시점 조건)
-  - 요청마다 새 연결, Connection: close  → 허니패치 공격 1건 = Decoy 1개, 응답 후 Decoy 종료
-  - 시간 = 요청 전송 직전 ~ 응답 전체 수신 (연결 수립 시간 제외)
-  - 공격: ../secret.txt   정상: readme.txt (같은 /files 처리 경로, 비교 공정성)
-  - 서버마다, 라운드마다 공격 중앙값과 정상 중앙값을 비교, 이를 여러 라운드 반복
-  - 처음 몇 건은 워밍업으로 버림, 요청 사이 간격을 둬 Decoy가 종료·회수되게 함 (상한 16 회피)
 """
 import argparse
 import json
 import os
+from pathlib import Path
 import socket
 import statistics
 import subprocess
 import sys
 import time
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
+FIXED_DIR = REPO_ROOT / "cases" / "fixed"
+if str(FIXED_DIR) not in sys.path:
+    sys.path.insert(0, str(FIXED_DIR))
+
 from run_cases import SECRET_MARKER, count_forks, free_port, read_response, wait_ready
 
-ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT_DIR = str(REPO_ROOT)
 MODES = ["unpatched", "honeypatch"]   # 보호 적용 전, 보호 적용 후
 
 ATTACK = "/files?name=../secret.txt"
