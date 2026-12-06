@@ -54,7 +54,7 @@ add_test(NAME unit COMMAND unit_tests)
 find_package(Python3 COMPONENTS Interpreter)
 if(Python3_FOUND)
   add_test(NAME cases
-           COMMAND ${Python3_EXECUTABLE} ${PROJECT_SOURCE_DIR}/tests/run_cases.py
+           COMMAND ${Python3_EXECUTABLE} ${PROJECT_SOURCE_DIR}/cases/fixed/run_cases.py
                    --bin $<TARGET_FILE:honeypatch_server>
                    --root ${PROJECT_SOURCE_DIR}/www
                    --out ${PROJECT_BINARY_DIR}/results)
