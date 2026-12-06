@@ -1,0 +1,4 @@
+phase,trial,cap,fixture_requests,decoy_responses,limit_403,other_fixture,created,ended,peak_alive,alive_at_probes,leak_responses,probe_successes,cpu_pct,mean_rss_mib,fork_errors,log_file
+pilot,1,1,40,1,39,0,1,1,1,1,0,10,1.126797675503586,2.2265625,0,logs/pilot-01-cap01.log.gz
+pilot,1,16,40,16,24,0,16,16,16,16,0,10,1.1212569611120766,7.2890625,0,logs/pilot-01-cap16.log.gz
+pilot,1,32,40,32,8,0,32,32,32,32,0,10,0.9165312259041777,10.48046875,0,logs/pilot-01-cap32.log.gz

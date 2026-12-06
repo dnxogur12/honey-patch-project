@@ -1,4 +1,3 @@
 build/
-results/
-report/final_report.pdf
 .cache/
+__pycache__/
