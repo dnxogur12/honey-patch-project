@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """13주차 추가 검증 사례.
 
@@ -10,11 +9,17 @@
 
 import argparse
 import os
+from pathlib import Path
 import socket
 import subprocess
 import sys
 import time
 import json
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+FIXED_DIR = REPO_ROOT / "cases" / "fixed"
+if str(FIXED_DIR) not in sys.path:
+    sys.path.insert(0, str(FIXED_DIR))
 
 # 기존 검증 코드의 공통 함수 재사용
 from run_cases import (
@@ -419,7 +424,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--bin",
-        default="./build-local/honeypatch_server",
+        default="./build/honeypatch_server",
     )
     parser.add_argument("--root", default="./www")
     args = parser.parse_args()
