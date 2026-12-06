@@ -11,10 +11,16 @@ import tempfile
 import argparse
 import json
 import os
+from pathlib import Path
 import socket
 import subprocess
 import sys
 import time
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+FIXED_DIR = REPO_ROOT / "cases" / "fixed"
+if str(FIXED_DIR) not in sys.path:
+    sys.path.insert(0, str(FIXED_DIR))
 
 from run_cases import (
     SECRET_MARKER,
@@ -24,7 +30,7 @@ from run_cases import (
     wait_ready,
 )
 
-ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT_DIR = str(REPO_ROOT)
 MODES = ["honeypatch"]
 
 
