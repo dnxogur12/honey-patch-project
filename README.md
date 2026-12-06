@@ -4,6 +4,12 @@ C++17 기반의 Honey-Patch HTTP 서버 프로토타입과 주차별 검증·실
 
 기본 빌드 및 단위 테스트부터 11주차 고정 검증 사례, 13주차 추가 검증 사례, 14주차 Decoy 수용량 실험까지 저장소 루트 디렉터리(`~/honey-patch-project`)에서 바로 실행할 수 있습니다.
 
+## 0. 요약
+
+* **논문**: Araujo et al., "From Patches to Honey-Patches: Lightweight Attacker Misdirection, Deception, and Disinformation", ACM CCS 2014
+* **팀**: 소프트웨어및시스템보안 7조
+* **산출물**: C++17 Honey-Patch HTTP 서버, 주차별 검증 스크립트, 14주차 실험 결과(`results/week14/`), 최종 보고서(`report/final_report.pdf`)
+
 ## 1. 저장소 구조
 
 * `src/` : HTTP 서버, 경로 탐색 탐지기, `fork()` 기반 Decoy 세션 분기 및 민감정보 마스킹 구현
@@ -18,9 +24,21 @@ C++17 기반의 Honey-Patch HTTP 서버 프로토타입과 주차별 검증·실
 
 * `experiments/` : 14주차 Decoy 수용량 측정 실험 스크립트 (`exp_decoy_cap.py`)
 
-* `results/` : 주차별 검증 비교 로그 및 14주차 실험 결과 산출물
+* `results/week14/` : 14주차 실험 결과 (`main/` 본 측정, `pilot/` 예비 측정)
+
+* `report/` : 최종 보고서 (`final_report.pdf`)
 
 ## 2. 빌드 및 실행 방법
+
+**실행 환경**: Ubuntu 24.04.4 LTS (WSL2, x86_64), GCC 13.3.0, CMake 3.28.3, Python 3.12.3
+
+```bash
+sudo apt install -y build-essential cmake python3 git
+git clone https://github.com/dnxogur12/honey-patch-project.git
+cd honey-patch-project
+```
+
+14주차 실험은 기준 커밋을 기록하므로 zip이 아닌 `git clone`으로 받은 폴더에서 실행해야 합니다.
 
 모든 명령어는 저장소 루트(`honey-patch-project`)에서 실행하는 것을 기준으로 합니다.
 
@@ -76,11 +94,20 @@ cmake --build build/week14 -j
 * **파일럿 실행 (`cap` 1, 16, 32 각 1회)**
 
   ```bash
-  python3 experiments/exp_decoy_cap.py --pilot --out /tmp/exp_pilot
+  python3 experiments/exp_decoy_cap.py --pilot --out results/week14/pilot
   ```
 
 * **본 실험 실행 (`CAPS = (1, 2, 4, 8, 16, 32)`, 워밍업 3회, 측정 30회)**
 
   ```bash
-  python3 experiments/exp_decoy_cap.py --out results/exp_decoy_cap
+  python3 experiments/exp_decoy_cap.py --out results/week14/main
   ```
+  
+`results/week14/main`과 `pilot`에는 이미 결과가 있으므로, 다시 실행할 때는 `--out`에 다른 경로를 지정해야 합니다.
+
+## 3. 결과 위치
+
+* `results/week14/main/` : 본 측정 결과. `environment.json`(환경·커밋), `trials.csv`(시행별 수치), `trials.jsonl`(요청별 원본), `summary.json`(통계), `logs/`(서버 로그)
+* `results/week14/pilot/` : 예비 측정 원본
+* `report/final_report.pdf` : 최종 보고서
+* 11~13주차 검증 스크립트는 결과를 터미널에 PASS/FAIL로 출력합니다.
