@@ -8,7 +8,7 @@ C++17 기반의 Honey-Patch HTTP 서버 프로토타입과 주차별 검증·실
 
 * **논문**: Araujo et al., "From Patches to Honey-Patches: Lightweight Attacker Misdirection, Deception, and Disinformation", ACM CCS 2014
 * **팀**: 소프트웨어및시스템보안 7조
-* **산출물**: C++17 Honey-Patch HTTP 서버, 주차별 검증 스크립트, 14주차 실험 결과(`results/week14/`), 최종 보고서(`report/final_report.pdf`)
+* **산출물**: C++17 Honey-Patch HTTP 서버, 주차별 검증 스크립트와 실행 결과(`results/`), 최종 보고서(`report/final_report.pdf`)
 
 ## 1. 저장소 구조
 
@@ -24,7 +24,7 @@ C++17 기반의 Honey-Patch HTTP 서버 프로토타입과 주차별 검증·실
 
 * `experiments/` : 14주차 Decoy 수용량 측정 실험 스크립트 (`exp_decoy_cap.py`)
 
-* `results/week14/` : 14주차 실험 결과 (`main/` 본 측정, `pilot/` 예비 측정)
+* `results/` : 실행 결과 (`week11/` 고정 검증 사례, `week13/` 추가 검증 사례, `week14/` Decoy 상한 실험)
 
 * `report/` : 최종 보고서 (`final_report.pdf`)
 
@@ -59,7 +59,7 @@ python3 tests/fork_limit_test.py
 ### (2) 11주차 고정 검증 사례 (`cases/fixed/`)
 
 ```bash
-python3 cases/fixed/run_cases.py --bin ./build/honeypatch_server --root ./www
+python3 cases/fixed/run_cases.py --bin ./build/honeypatch_server --root ./www --out results/week11
 ```
 
 ### (3) 13주차 추가 검증 사례 (`cases/extra/`)
@@ -74,6 +74,7 @@ python3 cases/extra/run_symlink_keepalive_cases.py
 python3 cases/extra/run_timing_cases.py
 python3 cases/extra/run_traversal_dot_cases.py
 ```
+`run_public_file_consistency_cases.py`, `run_symlink_keepalive_cases.py`, `run_timing_cases.py`, `run_traversal_dot_cases.py`는 결과를 기본적으로 `results/extra13*/`에 저장하며, 제출본의 `results/week13/`은 이 출력을 옮긴 것입니다. `run_extra_cases.py`와 `run_decoy_extra_cases.py`의 결과는 저장소에 포함하지 않았습니다.
 
 ### (4) 14주차 Decoy 수용량 실험 (`experiments/exp_decoy_cap.py`)
 
@@ -107,7 +108,9 @@ cmake --build build/week14 -j
 
 ## 3. 결과 위치
 
+* `results/week11/` : 11주차 고정 검증 사례의 모드별(unpatched, patched, honeypatch) 정상·위반·경계 응답과 defender.log
+* `results/week13/` : 13주차 추가 검증 사례 결과. symlink_keepalive/(C1·C2), public_file/(C3), timing/(C4), traversal/(A7·A8). 각 폴더에 모드·사례별 defender.log, result.json
 * `results/week14/main/` : 본 측정 결과. `environment.json`(환경·커밋), `trials.csv`(시행별 수치), `trials.jsonl`(요청별 원본), `summary.json`(통계), `logs/`(서버 로그)
 * `results/week14/pilot/` : 예비 측정 원본
+* 로그에 남는 저장소 절대 경로는 `<repo>`로 바꿔 두었습니다.
 * `report/final_report.pdf` : 최종 보고서
-* 11~13주차 검증 스크립트는 결과를 터미널에 PASS/FAIL로 출력합니다.
