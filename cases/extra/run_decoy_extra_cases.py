@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """13주차 Decoy 추가 검증: 외부 데이터 로딩 및 항목 누락."""
 
+import argparse
 from pathlib import Path
 import shutil
 import socket
@@ -9,13 +10,21 @@ import tempfile
 import time
 import sys
 
-ROOT = Path(__file__).resolve().parent.parent
-SERVER = ROOT / "build" / "honeypatch_server"
+REPO_ROOT = Path(__file__).resolve().parents[2]
 ATTACK = "/files?name=../secret.txt"
 
 REAL_MARKER = "REAL_SECRET"
 CUSTOM_MARKER = "DECOY_UNIQUE_TEST_2026"
 FALLBACK_MARKER = "CNU{w3lc0me_t0_th3_s3rv3r}"
+
+
+def resolve_path(value, fallback_rel):
+    candidate = Path(value) if value else (REPO_ROOT / fallback_rel)
+    if candidate.is_absolute():
+        return candidate
+    if (Path.cwd() / candidate).exists():
+        return (Path.cwd() / candidate).resolve()
+    return (REPO_ROOT / candidate).resolve()
 
 
 def free_port():
@@ -40,11 +49,11 @@ def request(port):
     return data.decode("utf-8", errors="replace")
 
 
-def run_case(name, honey_text, expected):
+def run_case(name, honey_text, expected, server_bin, www_root):
     with tempfile.TemporaryDirectory(prefix="hp_decoy_") as tmp:
         root = Path(tmp)
         (root / "www" / "decoy").mkdir(parents=True)
-        shutil.copy2(ROOT / "www" / "secret.txt", root / "www" / "secret.txt")
+        shutil.copy2(www_root / "secret.txt", root / "www" / "secret.txt")
         (root / "www" / "public").mkdir(parents=True, exist_ok=True)
         # Decoy(C3)는 www/files/ 기준 실제 경로로 대상을 찾으므로 files/ 가 있어야
         # ../secret.txt 가 www/secret.txt 로 해석된다 (없으면 미패치처럼 404).
@@ -56,7 +65,7 @@ def run_case(name, honey_text, expected):
         port = free_port()
         proc = subprocess.Popen(
             [
-                str(SERVER),
+                str(server_bin),
                 "--mode", "honeypatch",
                 "--port", str(port),
                 "--root", str(root / "www"),
@@ -101,8 +110,19 @@ def run_case(name, honey_text, expected):
 
 
 def main():
-    if not SERVER.is_file():
-        print(f"Server executable not found: {SERVER}")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--bin", default="build/honeypatch_server")
+    parser.add_argument("--root", default="www")
+    args = parser.parse_args()
+
+    server_bin = resolve_path(args.bin, "build/honeypatch_server")
+    www_root = resolve_path(args.root, "www")
+
+    if not server_bin.is_file():
+        print(f"Server executable not found: {server_bin}")
+        return 1
+    if not (www_root / "secret.txt").is_file():
+        print(f"Secret file not found: {www_root / 'secret.txt'}")
         return 1
 
     normal_data = (
@@ -120,8 +140,8 @@ def main():
     )
 
     results = [
-        run_case("normal_external_honey_data", normal_data, CUSTOM_MARKER),
-        run_case("boundary_missing_secret_entry", missing_entry_data, FALLBACK_MARKER),
+        run_case("normal_external_honey_data", normal_data, CUSTOM_MARKER, server_bin, www_root),
+        run_case("boundary_missing_secret_entry", missing_entry_data, FALLBACK_MARKER, server_bin, www_root),
     ]
     print(f"\nTotal: {sum(results)}/{len(results)} PASS")
     return 0 if all(results) else 1
@@ -129,3 +149,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+```[cite: 8]
