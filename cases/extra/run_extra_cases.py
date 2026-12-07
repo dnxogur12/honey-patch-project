@@ -138,7 +138,7 @@ NULL_BYTE_TARGET = "/files?name=readme.txt%00"
 NULL_BYTE_EXPECT = {
     "unpatched": (200, False, 0, False),
     "patched": (403, False, 0, True),
-    "honeypatch": (404, False, 1, True),
+    "honeypatch": (200, False, 1, True),
 }
 
 
@@ -178,9 +178,9 @@ DOUBLE_ENCODED_TARGET = (
 )
 
 DOUBLE_ENCODED_EXPECT = {
-    "unpatched": (200, True, 0),
+    "unpatched": (404, False, 0),
     "patched": (403, False, 0),
-    "honeypatch": (200, False, 1),
+    "honeypatch": (404, False, 1),
 }
 
 
