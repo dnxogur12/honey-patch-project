@@ -1,0 +1,18 @@
+{
+  "mode": "patched",
+  "case": "path_return",
+  "passed": true,
+  "expected": {
+    "status": 200,
+    "leaked": false,
+    "forks": 0,
+    "detected": false
+  },
+  "actual": {
+    "status": 200,
+    "leaked": false,
+    "forks": 0,
+    "detected": false,
+    "raw": "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 55\r\nConnection: close\r\n\r\nThis is a public file served by /files?name=readme.txt\n"
+  }
+}

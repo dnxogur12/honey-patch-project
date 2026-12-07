@@ -1,0 +1,24 @@
+2026-12-07 18:32:07 [pid=5568] [APP] mode=patched root=./www
+2026-12-07 18:32:07 [pid=5568] [HTTP] listening on 127.0.0.1:38561
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization
+2026-12-07 18:32:07 [pid=5568] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:07 [pid=5568] [DETECT] conn=2 attack name="../secret.txt" reason=path escapes base dir after normalization

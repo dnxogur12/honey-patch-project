@@ -1,0 +1,13 @@
+2026-12-07 18:32:08 [pid=5578] [APP] mode=honeypatch root=./www
+2026-12-07 18:32:08 [pid=5578] [HTTP] listening on 127.0.0.1:45895
+2026-12-07 18:32:08 [pid=5578] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 18:32:08 [pid=5578] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 18:32:08 [pid=5578] [HTTP] conn=2 GET /files?name=%252e%252e%252fsecret.txt
+2026-12-07 18:32:08 [pid=5578] [DETECT] conn=2 attack name="%2e%2e%2fsecret.txt" reason=double-encoded path traversal
+2026-12-07 18:32:08 [pid=5578] [FORK] conn=2 handed off to decoy pid=5579
+2026-12-07 18:32:08 [pid=5579] [FORK] conn=2 decoy child started
+2026-12-07 18:32:08 [pid=5579] [FORK] conn=2 decoy isolation: cpu_sec=5 mem_bytes=268435456 nofile=16 nproc=0 core=0 no_new_privs=1
+2026-12-07 18:32:08 [pid=5579] [DECOY] redacted 2 secret entries
+2026-12-07 18:32:08 [pid=5579] [DECOY] fake response status=404 target=%2e%2e%2fsecret.txt
+2026-12-07 18:32:08 [pid=5579] [HTTP] conn=2 decoy session closed
+2026-12-07 18:32:08 [pid=5578] [FORK] conn=2 decoy pid=5579 ended: exit code=0 duration=0.000s

@@ -1,0 +1,18 @@
+{
+  "mode": "patched",
+  "case": "empty_name",
+  "passed": true,
+  "expected": {
+    "status": 400,
+    "leaked": false,
+    "forks": 0,
+    "detected": false
+  },
+  "actual": {
+    "status": 400,
+    "leaked": false,
+    "forks": 0,
+    "detected": false,
+    "raw": "HTTP/1.1 400 Bad Request\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 13\r\nConnection: close\r\n\r\nmissing name\n"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "mode": "unpatched",
+  "case": "repeated_attack",
+  "passed": true,
+  "expected": {
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "leaks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "forks": 0,
+    "consistent": true
+  },
+  "actual": {
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "leaks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "forks": 0,
+    "consistent": true,
+    "responses": [
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 141\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - 실제 비밀 아님 (검증용 마커: REAL_SECRET)\nFLAG=REAL_SECRET{7f3a9c2e}\ndb_user=root\ndb_password=REAL_SECRET_db_pass\n"
+    ]
+  }
+}

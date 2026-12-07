@@ -1,0 +1,14 @@
+2026-12-07 18:32:06 [pid=5562] [APP] mode=unpatched root=./www
+2026-12-07 18:32:06 [pid=5562] [HTTP] listening on 127.0.0.1:49743
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt
+2026-12-07 18:32:06 [pid=5562] [HTTP] conn=2 GET /files?name=../secret.txt

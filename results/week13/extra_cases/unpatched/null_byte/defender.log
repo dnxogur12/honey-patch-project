@@ -1,0 +1,5 @@
+2026-12-07 18:32:06 [pid=5563] [APP] mode=unpatched root=./www
+2026-12-07 18:32:06 [pid=5563] [HTTP] listening on 127.0.0.1:56531
+2026-12-07 18:32:06 [pid=5563] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 18:32:06 [pid=5563] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 18:32:06 [pid=5563] [HTTP] conn=2 GET /files?name=readme.txt%00

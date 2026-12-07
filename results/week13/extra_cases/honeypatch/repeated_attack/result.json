@@ -1,0 +1,73 @@
+{
+  "mode": "honeypatch",
+  "case": "repeated_attack",
+  "passed": true,
+  "expected": {
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "leaks": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "forks": 1,
+    "consistent": true
+  },
+  "actual": {
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "leaks": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "forks": 1,
+    "consistent": true,
+    "responses": [
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n",
+      "HTTP/1.1 200 OK\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 90\r\nConnection: keep-alive\r\n\r\n# TEST SECRET - configuration\nFLAG=CNU{8c41b7e2}\ndb_user=root\ndb_password=Spring2026_demo\n"
+    ]
+  }
+}

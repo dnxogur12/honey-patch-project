@@ -1,0 +1,5 @@
+2026-12-07 18:32:08 [pid=5580] [APP] mode=honeypatch root=./www
+2026-12-07 18:32:08 [pid=5580] [HTTP] listening on 127.0.0.1:58625
+2026-12-07 18:32:08 [pid=5580] [HTTP] conn=1 accepted from 127.0.0.1
+2026-12-07 18:32:08 [pid=5580] [HTTP] conn=2 accepted from 127.0.0.1
+2026-12-07 18:32:08 [pid=5580] [HTTP] conn=2 GET /files?name=

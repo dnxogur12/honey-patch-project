@@ -1,0 +1,73 @@
+{
+  "mode": "patched",
+  "case": "repeated_attack",
+  "passed": true,
+  "expected": {
+    "statuses": [
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403
+    ],
+    "leaks": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "forks": 0,
+    "consistent": true
+  },
+  "actual": {
+    "statuses": [
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403
+    ],
+    "leaks": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "forks": 0,
+    "consistent": true,
+    "responses": [
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n",
+      "HTTP/1.1 403 Forbidden\r\nServer: hp-server\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: 10\r\nConnection: keep-alive\r\n\r\nforbidden\n"
+    ]
+  }
+}
