@@ -114,3 +114,10 @@ cmake --build build/week14 -j
 * `results/week14/pilot/` : 예비 측정 원본
 * 로그에 남는 저장소 절대 경로는 `<repo>`로 바꿔 두었습니다.
 * `report/final_report.pdf` : 최종 보고서
+
+## 4. 알려진 구현 한계
+
+* **C2 (Keep-Alive 연결 점유)**: 현재 서버는 정상 Keep-Alive 연결이 유지되는 동안 Main 서버의 요청 처리가 지연될 수 있습니다. `run_symlink_keepalive_cases.py` 실행 시 UNPATCHED, PATCHED, HONEYPATCH 세 모드에서 각각 Keep-Alive 관련 테스트 1건씩 FAIL이 발생하는 것을 확인했습니다. 이는 현재 구현의 알려진 한계이며, 테스트 결과를 임의로 PASS 처리하지 않았습니다.
+* **C4 (응답 시간 차이)**: 요청 처리 경로에 따른 응답 시간 차이가 남아 있어 시간 측정을 통한 동작 구분 가능성이 존재합니다. `run_timing_cases.py`는 이러한 차이를 확인하는 검증 사례입니다.
+
+두 한계는 `report/final_report.pdf`의 5장 「13주차 반례와 원논문의 차이」에도 명시되어 있습니다.
